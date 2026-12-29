@@ -1,0 +1,22 @@
+{
+  "name": "ticketnova",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "TicketNova — Your Ticket to Everything. All-in-one ticket booking platform.",
+  "scripts": {
+    "setup": "npm install && npm --prefix server install && npm --prefix client install",
+    "dev": "concurrently -n API,WEB -c magenta,cyan \"npm --prefix server run dev\" \"npm --prefix client run dev\"",
+    "dev:server": "npm --prefix server run dev",
+    "dev:client": "npm --prefix client run dev",
+    "build": "npm --prefix client run build",
+    "start": "npm --prefix server start",
+    "typecheck": "npm --prefix client run typecheck",
+    "verify:backend": "node server/scripts/verify-razorpay.mjs",
+    "verify:auth": "node server/scripts/verify-auth.mjs",
+    "verify:live-auth": "node server/scripts/verify-live-auth.mjs"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}

@@ -1,0 +1,263 @@
+{
+  "movies": [
+    {
+      "id": "mov-nebula-drift",
+      "title": "Nebula Drift",
+      "tagline": "Beyond the edge of everything we know.",
+      "description": "When a deep-space salvage crew intercepts a signal from a dying star, they uncover a map to a civilisation that vanished a billion years before Earth existed. A visually stunning odyssey about memory, gravity and the courage to cross the unknown.",
+      "poster": "https://images.unsplash.com/photo-1534447677768-be436bb09401?auto=format&fit=crop&w=700&q=80",
+      "backdrop": "https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=1600&q=80",
+      "genre": ["Sci-Fi", "Thriller"],
+      "language": ["English", "Hindi"],
+      "rating": 8.7,
+      "duration": "2h 28m",
+      "releaseDate": "2026-12-18",
+      "certificate": "UA 13+",
+      "director": "Aarav Mehta",
+      "cast": ["Riya Kapoor", "Vikram Sethi", "Neha Nair", "Arjun Rao"],
+      "trending": true,
+      "priceFrom": 240,
+      "showtimes": [
+        { "id": "st-nd-1", "theatre": "Nova IMAX, Phoenix Palladium", "city": "Mumbai", "format": "IMAX 3D", "time": "11:30 AM", "price": 420, "screen": "Screen 1", "bookedSeats": ["A1", "A2", "A3", "C5", "C6", "D8", "D9", "F2"] },
+        { "id": "st-nd-2", "theatre": "PVR: Nexus Shantiniketan", "city": "Bengaluru", "format": "Dolby Atmos", "time": "04:15 PM", "price": 320, "screen": "Screen 3", "bookedSeats": ["B4", "B5", "E1", "E2", "E3"] },
+        { "id": "st-nd-3", "theatre": "INOX: Select Citywalk", "city": "New Delhi", "format": "4DX", "time": "09:00 PM", "price": 480, "screen": "Screen 2", "bookedSeats": ["A6", "A7", "C1", "C2", "C3", "G10"] }
+      ]
+    },
+    {
+      "id": "mov-last-monsoon",
+      "title": "The Last Monsoon",
+      "tagline": "Some seasons never really end.",
+      "description": "Two estranged siblings return to their coastal hometown to settle their grandmother's estate, only to rediscover the letters that quietly shaped their family for three decades. An intimate, rain-soaked drama with an unforgettable score.",
+      "poster": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=700&q=80",
+      "backdrop": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=1600&q=80",
+      "genre": ["Drama", "Romance"],
+      "language": ["Hindi", "English"],
+      "rating": 8.3,
+      "duration": "2h 14m",
+      "releaseDate": "2026-11-27",
+      "certificate": "UA",
+      "director": "Meera Deshpande",
+      "cast": ["Ananya Verma", "Kabir Malhotra", "Sanjay Bhosle"],
+      "trending": true,
+      "priceFrom": 180,
+      "showtimes": [
+        { "id": "st-lm-1", "theatre": "Nova IMAX, Phoenix Palladium", "city": "Mumbai", "format": "2D", "time": "10:00 AM", "price": 220, "screen": "Screen 4", "bookedSeats": ["A4", "B2", "B3", "D5"] },
+        { "id": "st-lm-2", "theatre": "Cinépolis: Concord", "city": "Pune", "format": "Dolby", "time": "02:45 PM", "price": 240, "screen": "Screen 2", "bookedSeats": ["C4", "C5", "F6", "F7", "F8"] },
+        { "id": "st-lm-3", "theatre": "PVR: ICON", "city": "New Delhi", "format": "2D", "time": "07:30 PM", "price": 260, "screen": "Screen 5", "bookedSeats": ["B8", "B9", "E4"] }
+      ]
+    },
+    {
+      "id": "mov-velvet-horizon",
+      "title": "Velvet Horizon",
+      "tagline": "One last run across the edge of the world.",
+      "description": "A retired stunt pilot is pulled back into a high-stakes heist that spans three continents. Packed with practical-effects aerial sequences, razor-sharp wit and a pulse-pounding final act.",
+      "poster": "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=700&q=80",
+      "backdrop": "https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=1600&q=80",
+      "genre": ["Action", "Adventure"],
+      "language": ["English", "Tamil"],
+      "rating": 8.1,
+      "duration": "2h 41m",
+      "releaseDate": "2026-12-05",
+      "certificate": "UA 16+",
+      "director": "Karthik Subramanian",
+      "cast": ["Arya Menon", "Dev Pratap", "Lara D'Souza"],
+      "trending": true,
+      "priceFrom": 250,
+      "showtimes": [
+        { "id": "st-vh-1", "theatre": "PVR: Nexus Shantiniketan", "city": "Bengaluru", "format": "IMAX", "time": "12:15 PM", "price": 390, "screen": "Screen 1", "bookedSeats": ["A8", "A9", "A10", "D1", "D2"] },
+        { "id": "st-vh-2", "theatre": "INOX: Inorbit", "city": "Hyderabad", "format": "4DX", "time": "05:00 PM", "price": 450, "screen": "Screen 2", "bookedSeats": ["B1", "B2", "E7", "E8"] },
+        { "id": "st-vh-3", "theatre": "Nova IMAX, Phoenix Palladium", "city": "Mumbai", "format": "Dolby Atmos", "time": "10:15 PM", "price": 360, "screen": "Screen 2", "bookedSeats": ["C7", "C8", "C9", "G1"] }
+      ]
+    },
+    {
+      "id": "mov-midnight-kyoto",
+      "title": "Midnight in Kyoto",
+      "tagline": "Every lantern keeps a secret.",
+      "description": "A jazz pianist and a conservative restorer cross paths in the lantern-lit alleys of old Kyoto. Over one rain-swept week, they discover that the music they both love belongs to a shared, forgotten past.",
+      "poster": "https://images.unsplash.com/photo-1499856871958-5b9627545d1a?auto=format&fit=crop&w=700&q=80",
+      "backdrop": "https://images.unsplash.com/photo-1545569341-9eb8b30979d9?auto=format&fit=crop&w=1600&q=80",
+      "genre": ["Romance", "Drama"],
+      "language": ["Japanese", "English"],
+      "rating": 8.9,
+      "duration": "2h 06m",
+      "releaseDate": "2026-10-14",
+      "certificate": "UA",
+      "director": "Haruki Sato",
+      "cast": ["Yuki Tanaka", "Kenji Mori", "Ishita Roy"],
+      "trending": false,
+      "priceFrom": 210,
+      "showtimes": [
+        { "id": "st-mk-1", "theatre": "INOX: Select Citywalk", "city": "New Delhi", "format": "2D", "time": "01:00 PM", "price": 250, "screen": "Screen 4", "bookedSeats": ["A2", "C4", "C5"] },
+        { "id": "st-mk-2", "theatre": "Cinépolis: Concord", "city": "Pune", "format": "Dolby", "time": "06:15 PM", "price": 280, "screen": "Screen 1", "bookedSeats": ["D3", "D4", "F1", "F2"] },
+        { "id": "st-mk-3", "theatre": "PVR: ICON", "city": "New Delhi", "format": "2D", "time": "09:30 PM", "price": 270, "screen": "Screen 3", "bookedSeats": ["B6", "E9"] }
+      ]
+    },
+    {
+      "id": "mov-echoes-tomorrow",
+      "title": "Echoes of Tomorrow",
+      "tagline": "The future is calling. Are you listening?",
+      "description": "A quantum physicist receives transmissions bearing her own voice from forty years ahead. Racing against a collapsing timeline, she must decide whether to save the world or the person she loves.",
+      "poster": "https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=700&q=80",
+      "backdrop": "https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=1600&q=80",
+      "genre": ["Sci-Fi", "Mystery"],
+      "language": ["English"],
+      "rating": 7.9,
+      "duration": "2h 19m",
+      "releaseDate": "2026-12-12",
+      "certificate": "UA 13+",
+      "director": "Elena Vasquez",
+      "cast": ["Sara Lindqvist", "Marcus Cole", "Priya Menon"],
+      "trending": false,
+      "priceFrom": 230,
+      "showtimes": [
+        { "id": "st-et-1", "theatre": "PVR: Nexus Shantiniketan", "city": "Bengaluru", "format": "IMAX", "time": "11:00 AM", "price": 380, "screen": "Screen 2", "bookedSeats": ["B1", "B2", "B3", "E5"] },
+        { "id": "st-et-2", "theatre": "INOX: Inorbit", "city": "Hyderabad", "format": "2D", "time": "04:30 PM", "price": 240, "screen": "Screen 4", "bookedSeats": ["A7", "C9"] },
+        { "id": "st-et-3", "theatre": "Nova IMAX, Phoenix Palladium", "city": "Mumbai", "format": "Dolby Atmos", "time": "08:45 PM", "price": 340, "screen": "Screen 3", "bookedSeats": ["D4", "D5", "D6", "G8"] }
+      ]
+    },
+    {
+      "id": "mov-wildfire-run",
+      "title": "Wildfire Run",
+      "tagline": "No brakes. No backup. No turning back.",
+      "description": "A getaway driver with a strict no-harm code takes one final job across the Western Ghats when the client turns out to be the person who framed her brother.",
+      "poster": "https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=700&q=80",
+      "backdrop": "https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=1600&q=80",
+      "genre": ["Action", "Crime"],
+      "language": ["Hindi", "Telugu"],
+      "rating": 7.8,
+      "duration": "2h 32m",
+      "releaseDate": "2026-11-20",
+      "certificate": "A",
+      "director": "Rohit Shenoy",
+      "cast": ["Nisha Rawat", "Aditya Khanna", "Gaurav Nair"],
+      "trending": false,
+      "priceFrom": 190,
+      "showtimes": [
+        { "id": "st-wr-1", "theatre": "INOX: Inorbit", "city": "Hyderabad", "format": "2D", "time": "12:45 PM", "price": 210, "screen": "Screen 3", "bookedSeats": ["A1", "A2", "A3", "A4"] },
+        { "id": "st-wr-2", "theatre": "Cinépolis: Concord", "city": "Pune", "format": "Dolby Atmos", "time": "05:45 PM", "price": 290, "screen": "Screen 5", "bookedSeats": ["C2", "C3", "F8", "F9"] },
+        { "id": "st-wr-3", "theatre": "Nova IMAX, Phoenix Palladium", "city": "Mumbai", "format": "4DX", "time": "10:45 PM", "price": 430, "screen": "Screen 2", "bookedSeats": ["B7", "E1", "E2"] }
+      ]
+    },
+    {
+      "id": "mov-starlight-symphony",
+      "title": "Starlight Symphony",
+      "tagline": "A melody that brings a city together.",
+      "description": "When a conservatory faces closure, its students stage an open-air midnight concert that turns an ordinary neighbourhood into a celebration of music, friendship and second chances.",
+      "poster": "https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=700&q=80",
+      "backdrop": "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=1600&q=80",
+      "genre": ["Musical", "Family"],
+      "language": ["English", "Hindi"],
+      "rating": 8.5,
+      "duration": "2h 03m",
+      "releaseDate": "2026-12-01",
+      "certificate": "U",
+      "director": "Nandita Ghosh",
+      "cast": ["Tara Singh", "Rehan Qureshi", "Meera Iyer"],
+      "trending": false,
+      "priceFrom": 160,
+      "showtimes": [
+        { "id": "st-ss-1", "theatre": "PVR: ICON", "city": "New Delhi", "format": "2D", "time": "10:30 AM", "price": 180, "screen": "Screen 2", "bookedSeats": ["A5", "A6"] },
+        { "id": "st-ss-2", "theatre": "PVR: Nexus Shantiniketan", "city": "Bengaluru", "format": "Dolby", "time": "03:15 PM", "price": 220, "screen": "Screen 4", "bookedSeats": ["D7", "D8", "E7"] },
+        { "id": "st-ss-3", "theatre": "Nova IMAX, Phoenix Palladium", "city": "Mumbai", "format": "2D", "time": "07:00 PM", "price": 200, "screen": "Screen 5", "bookedSeats": ["B4", "C4", "C5"] }
+      ]
+    },
+    {
+      "id": "mov-glass-garden",
+      "title": "The Glass Garden",
+      "tagline": "Every beautiful house hides a room.",
+      "description": "A botanist hired to catalogue a reclusive architect's glasshouse discovers a series of meticulously preserved clues pointing to a disappearance that the entire town agreed to forget.",
+      "poster": "https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=700&q=80",
+      "backdrop": "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=1600&q=80",
+      "genre": ["Mystery", "Thriller"],
+      "language": ["English"],
+      "rating": 8.0,
+      "duration": "1h 58m",
+      "releaseDate": "2026-11-08",
+      "certificate": "UA 16+",
+      "director": "Oliver Grant",
+      "cast": ["Claire Whitmore", "Julian Foster", "Zoya Khan"],
+      "trending": false,
+      "priceFrom": 200,
+      "showtimes": [
+        { "id": "st-gg-1", "theatre": "INOX: Select Citywalk", "city": "New Delhi", "format": "2D", "time": "11:45 AM", "price": 230, "screen": "Screen 3", "bookedSeats": ["C1", "C2", "E3"] },
+        { "id": "st-gg-2", "theatre": "Cinépolis: Concord", "city": "Pune", "format": "2D", "time": "04:00 PM", "price": 210, "screen": "Screen 4", "bookedSeats": ["A9", "B9", "G5"] },
+        { "id": "st-gg-3", "theatre": "PVR: Nexus Shantiniketan", "city": "Bengaluru", "format": "Dolby Atmos", "time": "09:15 PM", "price": 310, "screen": "Screen 1", "bookedSeats": ["D1", "D2", "D3", "F4"] }
+      ]
+    }
+  ],
+  "flights": [
+    { "id": "fl-1", "airline": "IndiGo", "code": "6E-2014", "from": "New Delhi", "fromCode": "DEL", "to": "Mumbai", "toCode": "BOM", "departTime": "06:15", "arriveTime": "08:25", "duration": "2h 10m", "stops": 0, "price": 4890, "baggage": "15 kg", "refundable": false, "rating": 4.4, "cabinClasses": [{ "type": "Economy", "price": 4890, "seatsLeft": 9 }, { "type": "Premium Economy", "price": 6890, "seatsLeft": 4 }, { "type": "Business", "price": 12490, "seatsLeft": 2 }] },
+    { "id": "fl-2", "airline": "Air India", "code": "AI-865", "from": "New Delhi", "fromCode": "DEL", "to": "Mumbai", "toCode": "BOM", "departTime": "09:40", "arriveTime": "11:55", "duration": "2h 15m", "stops": 0, "price": 5640, "baggage": "25 kg", "refundable": true, "rating": 4.2, "cabinClasses": [{ "type": "Economy", "price": 5640, "seatsLeft": 14 }, { "type": "Business", "price": 14200, "seatsLeft": 3 }] },
+    { "id": "fl-3", "airline": "Vistara", "code": "UK-993", "from": "New Delhi", "fromCode": "DEL", "to": "Mumbai", "toCode": "BOM", "departTime": "14:20", "arriveTime": "16:30", "duration": "2h 10m", "stops": 0, "price": 6320, "baggage": "25 kg", "refundable": true, "rating": 4.7, "cabinClasses": [{ "type": "Economy", "price": 6320, "seatsLeft": 7 }, { "type": "Premium Economy", "price": 8990, "seatsLeft": 5 }, { "type": "Business", "price": 16800, "seatsLeft": 2 }] },
+    { "id": "fl-4", "airline": "Akasa Air", "code": "QP-1102", "from": "New Delhi", "fromCode": "DEL", "to": "Mumbai", "toCode": "BOM", "departTime": "18:50", "arriveTime": "21:05", "duration": "2h 15m", "stops": 0, "price": 4590, "baggage": "15 kg", "refundable": false, "rating": 4.5, "cabinClasses": [{ "type": "Economy", "price": 4590, "seatsLeft": 12 }] },
+    { "id": "fl-5", "airline": "IndiGo", "code": "6E-5332", "from": "Bengaluru", "fromCode": "BLR", "to": "New Delhi", "toCode": "DEL", "departTime": "07:05", "arriveTime": "09:50", "duration": "2h 45m", "stops": 0, "price": 5980, "baggage": "15 kg", "refundable": false, "rating": 4.4, "cabinClasses": [{ "type": "Economy", "price": 5980, "seatsLeft": 8 }, { "type": "Business", "price": 13900, "seatsLeft": 2 }] },
+    { "id": "fl-6", "airline": "Air India", "code": "AI-504", "from": "Mumbai", "fromCode": "BOM", "to": "Goa", "toCode": "GOI", "departTime": "08:30", "arriveTime": "09:40", "duration": "1h 10m", "stops": 0, "price": 3490, "baggage": "25 kg", "refundable": true, "rating": 4.2, "cabinClasses": [{ "type": "Economy", "price": 3490, "seatsLeft": 18 }, { "type": "Business", "price": 8900, "seatsLeft": 4 }] },
+    { "id": "fl-7", "airline": "IndiGo", "code": "6E-1421", "from": "New Delhi", "fromCode": "DEL", "to": "Dubai", "toCode": "DXB", "departTime": "10:15", "arriveTime": "13:50", "duration": "3h 05m", "stops": 0, "price": 14250, "baggage": "25 kg", "refundable": false, "rating": 4.4, "cabinClasses": [{ "type": "Economy", "price": 14250, "seatsLeft": 6 }, { "type": "Business", "price": 36900, "seatsLeft": 1 }] },
+    { "id": "fl-8", "airline": "Singapore Airlines", "code": "SQ-401", "from": "Bengaluru", "fromCode": "BLR", "to": "Singapore", "toCode": "SIN", "departTime": "22:10", "arriveTime": "05:45", "duration": "4h 05m", "stops": 0, "price": 18400, "baggage": "30 kg", "refundable": true, "rating": 4.9, "cabinClasses": [{ "type": "Economy", "price": 18400, "seatsLeft": 11 }, { "type": "Premium Economy", "price": 26900, "seatsLeft": 4 }, { "type": "Business", "price": 58500, "seatsLeft": 2 }] },
+    { "id": "fl-9", "airline": "Vistara", "code": "UK-836", "from": "Hyderabad", "fromCode": "HYD", "to": "Chennai", "toCode": "MAA", "departTime": "13:05", "arriveTime": "14:15", "duration": "1h 10m", "stops": 0, "price": 3980, "baggage": "25 kg", "refundable": true, "rating": 4.7, "cabinClasses": [{ "type": "Economy", "price": 3980, "seatsLeft": 15 }] },
+    { "id": "fl-10", "airline": "Akasa Air", "code": "QP-1408", "from": "Mumbai", "fromCode": "BOM", "to": "New Delhi", "toCode": "DEL", "departTime": "20:30", "arriveTime": "22:40", "duration": "2h 10m", "stops": 0, "price": 4690, "baggage": "15 kg", "refundable": false, "rating": 4.5, "cabinClasses": [{ "type": "Economy", "price": 4690, "seatsLeft": 10 }, { "type": "Premium Economy", "price": 6490, "seatsLeft": 3 }] }
+  ],
+  "trains": [
+    { "id": "tr-1", "name": "Mumbai Rajdhani Express", "number": "12951", "from": "New Delhi", "fromCode": "NDLS", "to": "Mumbai Central", "toCode": "MMCT", "departTime": "16:55", "arriveTime": "08:35", "duration": "15h 40m", "runningDays": "Daily", "rating": 4.6, "classes": [{ "type": "3A", "price": 2450, "available": 42, "status": "Available" }, { "type": "2A", "price": 3580, "available": 11, "status": "RAC 4" }, { "type": "1A", "price": 6120, "available": 3, "status": "Available" }] },
+    { "id": "tr-2", "name": "August Kranti Rajdhani", "number": "12954", "from": "New Delhi", "fromCode": "NDLS", "to": "Mumbai Central", "toCode": "MMCT", "departTime": "17:15", "arriveTime": "09:48", "duration": "16h 33m", "runningDays": "Daily", "rating": 4.4, "classes": [{ "type": "3A", "price": 2320, "available": 64, "status": "Available" }, { "type": "2A", "price": 3410, "available": 18, "status": "Available" }] },
+    { "id": "tr-3", "name": "Vande Bharat Express", "number": "22436", "from": "New Delhi", "fromCode": "NDLS", "to": "Varanasi", "toCode": "BSBS", "departTime": "06:00", "arriveTime": "14:00", "duration": "8h 00m", "runningDays": "All except Wed", "rating": 4.8, "classes": [{ "type": "CC", "price": 1760, "available": 27, "status": "Available" }, { "type": "EC", "price": 3310, "available": 6, "status": "Available" }] },
+    { "id": "tr-4", "name": "Bengaluru Shatabdi", "number": "12008", "from": "Chennai Central", "fromCode": "MAS", "to": "Bengaluru City", "toCode": "SBC", "departTime": "06:00", "arriveTime": "11:05", "duration": "5h 05m", "runningDays": "Daily", "rating": 4.5, "classes": [{ "type": "CC", "price": 1140, "available": 38, "status": "Available" }, { "type": "EC", "price": 2180, "available": 9, "status": "Available" }] },
+    { "id": "tr-5", "name": "Deccan Queen", "number": "12124", "from": "Pune Junction", "fromCode": "PUNE", "to": "Mumbai CSMT", "toCode": "CSMT", "departTime": "17:10", "arriveTime": "20:25", "duration": "3h 15m", "runningDays": "Daily", "rating": 4.7, "classes": [{ "type": "CC", "price": 565, "available": 82, "status": "Available" }, { "type": "EC", "price": 1120, "available": 14, "status": "Available" }] },
+    { "id": "tr-6", "name": "Howrah Duronto Express", "number": "12274", "from": "New Delhi", "fromCode": "NDLS", "to": "Howrah", "toCode": "HWH", "departTime": "12:40", "arriveTime": "05:10", "duration": "16h 30m", "runningDays": "All except Sun", "rating": 4.3, "classes": [{ "type": "3A", "price": 2680, "available": 19, "status": "Available" }, { "type": "2A", "price": 3920, "available": 5, "status": "RAC 2" }, { "type": "SL", "price": 890, "available": 104, "status": "Available" }] },
+    { "id": "tr-7", "name": "Garib Rath Express", "number": "12909", "from": "New Delhi", "fromCode": "NDLS", "to": "Bengaluru City", "toCode": "SBC", "departTime": "11:20", "arriveTime": "15:30", "duration": "28h 10m", "runningDays": "Daily", "rating": 4.0, "classes": [{ "type": "3A", "price": 1890, "available": 36, "status": "Available" }, { "type": "SL", "price": 690, "available": 148, "status": "Available" }] },
+    { "id": "tr-8", "name": "Konkan Kanya Express", "number": "10111", "from": "Mumbai CSMT", "fromCode": "CSMT", "to": "Goa Madgaon", "toCode": "MAO", "departTime": "23:35", "arriveTime": "10:40", "duration": "11h 05m", "runningDays": "Daily", "rating": 4.4, "classes": [{ "type": "CC", "price": 780, "available": 45, "status": "Available" }, { "type": "3A", "price": 1610, "available": 12, "status": "Available" }, { "type": "SL", "price": 460, "available": 96, "status": "Available" }] }
+  ],
+  "buses": [
+    { "id": "bs-1", "operator": "Nova Travels", "busType": "AC Sleeper", "from": "Bengaluru", "to": "Hyderabad", "departTime": "21:30", "arriveTime": "06:15", "duration": "8h 45m", "price": 1190, "rating": 4.7, "seatsTotal": 32, "bookedSeats": ["L1", "L2", "L5", "U3", "U4", "U7", "U8"], "amenities": ["Wi-Fi", "Charging", "Blanket", "Water Bottle"], "boardingPoints": [{ "name": "Madiwala", "time": "21:30" }, { "name": "Silk Board", "time": "21:50" }, { "name": "Electronic City", "time": "22:15" }], "droppingPoints": [{ "name": "Miyapur", "time": "05:45" }, { "name": "Kukatpally", "time": "06:00" }, { "name": "Ameerpet", "time": "06:15" }] },
+    { "id": "bs-2", "operator": "Orange Tours", "busType": "AC Sleeper", "from": "Bengaluru", "to": "Hyderabad", "departTime": "22:15", "arriveTime": "07:00", "duration": "8h 45m", "price": 1050, "rating": 4.3, "seatsTotal": 32, "bookedSeats": ["L3", "L4", "L6", "U1", "U2", "U10"], "amenities": ["Charging", "Blanket", "Live Tracking"], "boardingPoints": [{ "name": "Kalasipalya", "time": "22:15" }, { "name": "Silk Board", "time": "22:40" }], "droppingPoints": [{ "name": "Kukatpally", "time": "06:40" }, { "name": "Lakdikapul", "time": "07:00" }] },
+    { "id": "bs-3", "operator": "VRL Travels", "busType": "Non-AC Sleeper", "from": "Bengaluru", "to": "Hyderabad", "departTime": "20:45", "arriveTime": "06:20", "duration": "9h 35m", "price": 790, "rating": 4.1, "seatsTotal": 30, "bookedSeats": ["L1", "L8", "U5", "U6", "U11"], "amenities": ["Charging", "Water Bottle"], "boardingPoints": [{ "name": "Madiwala", "time": "20:45" }, { "name": "Electronic City", "time": "21:20" }], "droppingPoints": [{ "name": "Miyapur", "time": "05:50" }, { "name": "Ameerpet", "time": "06:20" }] },
+    { "id": "bs-4", "operator": "IntrCity SmartBus", "busType": "AC Seater", "from": "Bengaluru", "to": "Hyderabad", "departTime": "07:00", "arriveTime": "15:30", "duration": "8h 30m", "price": 940, "rating": 4.6, "seatsTotal": 36, "bookedSeats": ["S1", "S2", "S3", "S8", "S9", "S14"], "amenities": ["Wi-Fi", "Charging", "Live Tracking", "CCTV"], "boardingPoints": [{ "name": "Madiwala", "time": "07:00" }, { "name": "Silk Board", "time": "07:25" }], "droppingPoints": [{ "name": "Kukatpally", "time": "15:00" }, { "name": "Ameerpet", "time": "15:30" }] },
+    { "id": "bs-5", "operator": "SRS Travels", "busType": "Non-AC Seater", "from": "Bengaluru", "to": "Hyderabad", "departTime": "09:30", "arriveTime": "19:15", "duration": "9h 45m", "price": 620, "rating": 3.9, "seatsTotal": 40, "bookedSeats": ["S4", "S5", "S11", "S12", "S19"], "amenities": ["Charging"], "boardingPoints": [{ "name": "Kalasipalya", "time": "09:30" }, { "name": "Silk Board", "time": "09:55" }], "droppingPoints": [{ "name": "Lakdikapul", "time": "19:15" }] },
+    { "id": "bs-6", "operator": "Nova Travels", "busType": "AC Sleeper", "from": "Mumbai", "to": "Goa", "departTime": "22:00", "arriveTime": "06:30", "duration": "8h 30m", "price": 1290, "rating": 4.7, "seatsTotal": 32, "bookedSeats": ["L1", "L2", "L3", "U1"], "amenities": ["Wi-Fi", "Charging", "Blanket", "Water Bottle"], "boardingPoints": [{ "name": "Borivali", "time": "22:00" }, { "name": "Andheri", "time": "22:35" }, { "name": "Dadar", "time": "23:10" }], "droppingPoints": [{ "name": "Panaji", "time": "06:00" }, { "name": "Margao", "time": "06:30" }] },
+    { "id": "bs-7", "operator": "Paulo Travels", "busType": "AC Seater", "from": "Mumbai", "to": "Goa", "departTime": "08:00", "arriveTime": "16:45", "duration": "8h 45m", "price": 980, "rating": 4.5, "seatsTotal": 36, "bookedSeats": ["S2", "S3", "S6", "S7"], "amenities": ["Charging", "Water Bottle", "Live Tracking"], "boardingPoints": [{ "name": "Andheri", "time": "08:00" }, { "name": "Dadar", "time": "08:40" }], "droppingPoints": [{ "name": "Panaji", "time": "16:15" }, { "name": "Margao", "time": "16:45" }] },
+    { "id": "bs-8", "operator": "Neeta Travels", "busType": "Non-AC Seater", "from": "Mumbai", "to": "Pune", "departTime": "10:15", "arriveTime": "14:30", "duration": "4h 15m", "price": 380, "rating": 4.0, "seatsTotal": 40, "bookedSeats": ["S1", "S2", "S3", "S4", "S10", "S11"], "amenities": ["Charging"], "boardingPoints": [{ "name": "Dadar", "time": "10:15" }, { "name": "Chembur", "time": "10:45" }], "droppingPoints": [{ "name": "Shivajinagar", "time": "14:15" }, { "name": "Swargate", "time": "14:30" }] }
+  ],
+  "events": [
+    { "id": "ev-1", "title": "Nova Soundwave Festival", "category": "Concert", "date": "2027-01-16", "time": "06:00 PM", "venue": "Jio World Garden", "city": "Mumbai", "image": "https://images.unsplash.com/photo-1459749411175-04bf5292ceea?auto=format&fit=crop&w=1200&q=80", "description": "Three stages, twelve headline acts and a night of immersive light installations. Experience electronic, indie and fusion live under the stars with 25,000 fellow music lovers.", "organizer": "Nova Live", "rating": 4.8, "tags": ["Live Music", "EDM", "Food Court"], "ticketTiers": [{ "id": "gen", "name": "General", "price": 1499, "available": 240, "perks": ["Access to all 3 stages", "Food village entry"] }, { "id": "vip", "name": "VIP", "price": 3499, "available": 65, "perks": ["Priority entry", "Elevated viewing deck", "Complimentary drink"] }, { "id": "premium", "name": "Premium", "price": 6499, "available": 18, "perks": ["Backstage lounge", "Artist meet & greet", "Limited edition merch"] }] },
+    { "id": "ev-2", "title": "Lanterns & Legends", "category": "Festival", "date": "2027-01-24", "time": "05:30 PM", "venue": "Lodhi Garden Amphitheatre", "city": "New Delhi", "image": "https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=1200&q=80", "description": "A luminous winter festival celebrating folk arts, handmade crafts, regional cuisine and storytelling beneath thousands of floating lanterns.", "organizer": "Heritage Collective", "rating": 4.7, "tags": ["Culture", "Artisan Market", "Family Friendly"], "ticketTiers": [{ "id": "gen", "name": "General", "price": 599, "available": 410, "perks": ["Full festival access", "Lantern release kit"] }, { "id": "vip", "name": "VIP", "price": 1299, "available": 80, "perks": ["Express entry", "Craft workshop", "Lounge access"] }, { "id": "premium", "name": "Premium", "price": 2299, "available": 25, "perks": ["Guided heritage walk", "Chef's tasting table"] }] },
+    { "id": "ev-3", "title": "Full-Stack Architecture Summit", "category": "Workshop", "date": "2027-02-06", "time": "09:30 AM", "venue": "Nova Tech Hub, HSR Layout", "city": "Bengaluru", "image": "https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=1200&q=80", "description": "A hands-on day of system design, cloud-native architecture and production TypeScript patterns led by principal engineers from top product teams.", "organizer": "Nova Dev Guild", "rating": 4.9, "tags": ["Tech", "Hands-on", "Certificate"], "ticketTiers": [{ "id": "gen", "name": "General", "price": 1999, "available": 120, "perks": ["All talks", "Workshops", "Lunch & coffee"] }, { "id": "vip", "name": "VIP", "price": 3999, "available": 35, "perks": ["Front-row seating", "Speaker Q&A", "Recording access"] }, { "id": "premium", "name": "Premium", "price": 6999, "available": 10, "perks": ["1:1 mentorship slot", "Architecture review", "After-party"] }] },
+    { "id": "ev-4", "title": "Indie Nights: Acoustic Sessions", "category": "Concert", "date": "2027-02-12", "time": "07:30 PM", "venue": "The Habitat Commons", "city": "Pune", "image": "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=1200&q=80", "description": "An intimate evening of unplugged sets from four of the country's most exciting independent songwriters, in a candlelit open-air courtyard.", "organizer": "Common Ground Music", "rating": 4.6, "tags": ["Acoustic", "Indie", "Intimate"], "ticketTiers": [{ "id": "gen", "name": "General", "price": 799, "available": 95, "perks": ["Standing area", "Drink coupon"] }, { "id": "vip", "name": "VIP", "price": 1599, "available": 30, "perks": ["Reserved table", "Priority bar"] }, { "id": "premium", "name": "Premium", "price": 2499, "available": 12, "perks": ["Front-row sofa", "Signed EP", "Artist hangout"] }] },
+    { "id": "ev-5", "title": "Nova Innovate College Fest", "category": "College Event", "date": "2027-02-19", "time": "10:00 AM", "venue": "Nova University Campus", "city": "Hyderabad", "image": "https://images.unsplash.com/photo-1523580494863-6f3031224c94?auto=format&fit=crop&w=1200&q=80", "description": "Three days of hackathons, debate, robotics, cultural showcases and a headline DJ night. Open to students across all campuses.", "organizer": "Nova Student Council", "rating": 4.5, "tags": ["Hackathon", "Cultural", "Student ID"], "ticketTiers": [{ "id": "gen", "name": "General", "price": 349, "available": 600, "perks": ["All daytime events", "Food stalls"] }, { "id": "vip", "name": "VIP", "price": 899, "available": 140, "perks": ["Hackathon priority", "Merch kit", "DJ night entry"] }, { "id": "premium", "name": "Premium", "price": 1499, "available": 40, "perks": ["All-access pass", "Judge's dinner", "Trophy category entry"] }] },
+    { "id": "ev-6", "title": "Design Systems Lab", "category": "Workshop", "date": "2027-02-27", "time": "10:00 AM", "venue": "WeWork Galaxy, Residency Road", "city": "Bengaluru", "image": "https://images.unsplash.com/photo-1505373877841-8d25f7d46678?auto=format&fit=crop&w=1200&q=80", "description": "Build a scalable component library from scratch: tokens, accessibility, motion principles and design-to-code workflows in Figma and React.", "organizer": "PixelCraft Studio", "rating": 4.8, "tags": ["Design", "UI/UX", "Small Batch"], "ticketTiers": [{ "id": "gen", "name": "General", "price": 2499, "available": 40, "perks": ["Full-day lab", "Starter kit", "Lunch"] }, { "id": "vip", "name": "VIP", "price": 4499, "available": 15, "perks": ["Portfolio review", "Template library"] }, { "id": "premium", "name": "Premium", "price": 7499, "available": 6, "perks": ["1:1 design critique", "Team licence", "Follow-up coaching"] }] },
+    { "id": "ev-7", "title": "Sunset Jazz & Blues", "category": "Concert", "date": "2027-03-05", "time": "05:00 PM", "venue": "Candolim Beach Stage", "city": "Goa", "image": "https://images.unsplash.com/photo-1470225620780-dba8ba36b745?auto=format&fit=crop&w=1200&q=80", "description": "A golden-hour concert by the sea featuring a six-piece jazz ensemble and special guest vocalists. Limited beachfront seating.", "organizer": "Coastal Sessions", "rating": 4.9, "tags": ["Jazz", "Beachfront", "Sunset"], "ticketTiers": [{ "id": "gen", "name": "General", "price": 1299, "available": 180, "perks": ["Beach mat seating", "Sunset welcome drink"] }, { "id": "vip", "name": "VIP", "price": 2799, "available": 45, "perks": ["Front-row cabana", "Two drinks"] }, { "id": "premium", "name": "Premium", "price": 4999, "available": 14, "perks": ["Private deck", "Dinner platter", "Musician meet & greet"] }] },
+    { "id": "ev-8", "title": "Future Cities Expo", "category": "Exhibition", "date": "2027-03-14", "time": "11:00 AM", "venue": "Yashobhoomi Convention Centre", "city": "New Delhi", "image": "https://images.unsplash.com/photo-1511578314322-379afb476865?auto=format&fit=crop&w=1200&q=80", "description": "Explore sustainable mobility, smart infrastructure and urban innovation through interactive pavilions, keynotes and live demos.", "organizer": "Urban Futures Alliance", "rating": 4.4, "tags": ["Expo", "Innovation", "Family Friendly"], "ticketTiers": [{ "id": "gen", "name": "General", "price": 499, "available": 850, "perks": ["All pavilions", "Demo zone"] }, { "id": "vip", "name": "VIP", "price": 1499, "available": 110, "perks": ["Express lane", "Keynote seating"] }, { "id": "premium", "name": "Premium", "price": 3299, "available": 30, "perks": ["Exhibitor lounge", "Guided tour", "Networking lunch"] }] }
+  ],
+  "coupons": [
+    { "code": "NOVA20", "description": "20% off on any booking (up to ₹500)", "discountType": "percent", "value": 20, "minAmount": 499, "maxDiscount": 500, "active": true },
+    { "code": "FIRSTFLIGHT", "description": "Flat ₹350 off on bookings above ₹1,500", "discountType": "flat", "value": 350, "minAmount": 1500, "active": true },
+    { "code": "WEEKEND15", "description": "15% off weekend plans (up to ₹750)", "discountType": "percent", "value": 15, "minAmount": 999, "maxDiscount": 750, "active": true },
+    { "code": "NOVA100", "description": "Flat ₹100 off on bookings above ₹299", "discountType": "flat", "value": 100, "minAmount": 299, "active": true }
+  ],
+  "destinations": [
+    { "id": "dst-1", "name": "Goa", "country": "India", "image": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=900&q=80", "fromPrice": 3490, "tag": "Beach Escape", "flights": 12 },
+    { "id": "dst-2", "name": "Venice", "country": "Italy", "image": "https://images.unsplash.com/photo-1523906834658-6e24ef2386f9?auto=format&fit=crop&w=900&q=80", "fromPrice": 42900, "tag": "Romantic Getaway", "flights": 8 },
+    { "id": "dst-3", "name": "Paris", "country": "France", "image": "https://images.unsplash.com/photo-1499856871958-5b9627545d1a?auto=format&fit=crop&w=900&q=80", "fromPrice": 45500, "tag": "City of Lights", "flights": 15 },
+    { "id": "dst-4", "name": "Tokyo", "country": "Japan", "image": "https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?auto=format&fit=crop&w=900&q=80", "fromPrice": 38900, "tag": "Culture & Cuisine", "flights": 9 },
+    { "id": "dst-5", "name": "Dubai", "country": "UAE", "image": "https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=900&q=80", "fromPrice": 14250, "tag": "Luxury & Shopping", "flights": 18 },
+    { "id": "dst-6", "name": "Santorini", "country": "Greece", "image": "https://images.unsplash.com/photo-1533105079780-92b9be482077?auto=format&fit=crop&w=900&q=80", "fromPrice": 51200, "tag": "Island Bliss", "flights": 6 }
+  ],
+  "offers": [
+    { "id": "off-1", "title": "20% OFF Your First Booking", "subtitle": "Use code NOVA20 across movies, travel and events.", "code": "NOVA20", "badge": "LIMITED TIME", "gradient": "from-violet-600 via-purple-600 to-blue-600" },
+    { "id": "off-2", "title": "Fly for Less This Season", "subtitle": "Flat ₹350 off domestic flights above ₹1,500 with FIRSTFLIGHT.", "code": "FIRSTFLIGHT", "badge": "TRAVEL DEAL", "gradient": "from-blue-600 via-cyan-600 to-teal-500" },
+    { "id": "off-3", "title": "Weekend unwind, extra savings", "subtitle": "Save 15% on every weekend plan with WEEKEND15.", "code": "WEEKEND15", "badge": "EVERY WEEKEND", "gradient": "from-fuchsia-600 via-pink-600 to-purple-600" }
+  ],
+  "reviews": [
+    { "id": "rev-1", "name": "Aditi Sharma", "role": "Frequent traveller · Mumbai", "rating": 5, "quote": "Booked a last-minute flight and a movie night in the same checkout flow. The QR ticket and seat map were effortless — genuinely the smoothest booking app I've used." },
+    { "id": "rev-2", "name": "Rohan Iyer", "role": "Music fan · Bengaluru", "rating": 5, "quote": "Nova Soundwave tickets sold out everywhere else, but I grabbed VIP passes here in under two minutes. The digital ticket scanned straight at the gate." },
+    { "id": "rev-3", "name": "Priya Nair", "role": "Weekend explorer · Pune", "rating": 5, "quote": "The interactive bus seat layout and boarding point picker are so thoughtful. Being able to see simulated availability up front saved me a lot of guesswork." },
+    { "id": "rev-4", "name": "Kabir Malhotra", "role": "Daily commuter · New Delhi", "rating": 4, "quote": "Clean interface, fast filters and clear pricing with no surprises at checkout. The theme toggle and dark mode look fantastic." }
+  ],
+  "faqs": [
+    { "q": "Is TicketNova a real payment and ticketing service?", "a": "Accounts and SMS OTP verification are real, but catalogue listings, availability, prices, seat maps, coupons and checkout outcomes are simulated previews — no real card numbers are collected, no money is charged, and live payments are disabled." },
+    { "q": "Do I need a MongoDB database to use TicketNova?", "a": "Yes. Accounts and bookings are stored in MongoDB, and login OTPs are sent as real SMS via Twilio to your registered phone number." },
+    { "q": "Can I cancel a booking?", "a": "Yes. Visit My Bookings, find your confirmed ticket and select Cancel Booking; the cancellation is recorded and your seat/availability is released." },
+    { "q": "How do I use a coupon code?", "a": "On the checkout page, enter one of the available codes such as NOVA20, FIRSTFLIGHT, WEEKEND15 or NOVA100 and click Apply. The discount is recalculated instantly against your subtotal." },
+    { "q": "What does the QR code on my ticket contain?", "a": "The QR code encodes your unique TicketNova booking reference and booking details for preview purposes. You can print your ticket directly from the confirmation page." },
+    { "q": "Is there an admin dashboard?", "a": "Yes. An administrator created with npm --prefix server run create-admin can sign in with their registered email and phone (verified by SMS OTP) to access analytics, catalog, booking and payment management." }
+  ]
+}
