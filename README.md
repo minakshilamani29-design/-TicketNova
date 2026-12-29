@@ -35,7 +35,7 @@ A premium, production-style **all-in-one ticket booking platform** built with Re
 
 - **Frontend:** React 18, Vite 8, TypeScript, Tailwind CSS, Framer Motion, Lucide React, React Router 7, Recharts, `qrcode`
 - **Backend:** Node.js, Express, Mongoose 9 (MongoDB), Twilio REST SMS API, authorized email webhook / SMTP transport, JWT (`jsonwebtoken`), `bcryptjs`, CORS, `dotenv`, `helmet`, `express-rate-limit`, `zod`
-- **Shared logic:** `shared/catalog.json` and `shared/assistantEngine.js` used by both client and server; `server/scripts/sync-shared.js` mirrors shared assets for independent server deployment
+- **Shared logic:** `shared/catalog.json` and `shared/assistantEngine.js` used by both client and server; `server/scripts/sync-shared.js` and `client/scripts/sync-shared.js` mirror shared assets for independent server/frontend deployment
 - **Shared data:** `shared/catalog.json` — imported by both the offline preview catalog and the server store so listings stay consistent
 
 ---
@@ -82,6 +82,8 @@ TicketNova/
     ├── vercel.json              # SPA rewrite /(.*) -> /index.html for refresh-safe routing
     ├── vite.config.ts           # dev proxy /api -> :4000, vendor chunking
     ├── tailwind.config.js
+    ├── scripts/sync-shared.js   # mirrors ../shared into client/shared/ during monorepo builds
+    ├── shared/                  # committed mirror of shared/* for standalone client deployment
     └── src/
         ├── App.tsx              # routes & providers with React.lazy code splitting
         ├── types/index.ts       # shared TypeScript interfaces
@@ -406,7 +408,7 @@ Preview coupon codes: `NOVA20` (20% off), `FIRSTFLIGHT` (flat ₹750 off flights
 
 ## ▲ Vercel deployment
 
-- **Frontend (`client/`):** Vite build with `client/vercel.json` rewriting `/(.*)` → `/index.html` so React Router refreshes and deep links work on Vercel. Set `VITE_API_URL` to your deployed API (`https://<your-api-domain>/api`). Route-level `React.lazy` keeps the 419 kB Recharts chunk out of the initial load.
+- **Frontend (`client/`):** Vite build with `client/vercel.json` (`buildCommand`: `npm run build`, `outputDirectory`: `dist`) rewriting `/(.*)` → `/index.html` so React Router refreshes and deep links work on Vercel. Set the Vercel **Root Directory** to `client`, **Build Command** to `npm run build` and **Output Directory** to `dist`. `client/shared/` holds a committed copy of the canonical `shared/catalog.json`, `shared/assistantEngine.js` and `shared/assistantEngine.d.ts` so the frontend builds standalone when Vercel deploys only `client/`; `client/scripts/sync-shared.js` refreshes that mirror from `../shared` during local/monorepo builds. Set `VITE_API_URL` to your deployed API (`https://<your-api-domain>/api`). Route-level `React.lazy` keeps the 419 kB Recharts chunk out of the initial load.
 - **Static `TicketNova-Deploy/`:** compiled `client/dist` assets plus `vercel.json` SPA rewrite, with no `.env`, keys or secrets. Re-sync after builds with PowerShell:
   ```powershell
   npm run build

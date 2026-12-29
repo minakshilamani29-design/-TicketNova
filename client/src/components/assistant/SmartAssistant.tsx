@@ -8,7 +8,7 @@ import { useCatalog } from '../../context/CatalogContext';
 import { api } from '../../lib/api';
 import { currency } from '../../lib/format';
 import type { AssistantAnswer, AssistantResult, Category } from '../../types';
-import { answerQuery, ASSISTANT_SUGGESTIONS } from '../../../../shared/assistantEngine.js';
+import { answerQuery, ASSISTANT_SUGGESTIONS } from '../../../shared/assistantEngine.js';
 
 interface Message {
   id: string;

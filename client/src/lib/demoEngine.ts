@@ -1,5 +1,5 @@
-import rawCatalog from '../../../shared/catalog.json';
-import { answerQuery, ASSISTANT_SUGGESTIONS } from '../../../shared/assistantEngine.js';
+import rawCatalog from '../../shared/catalog.json';
+import { answerQuery, ASSISTANT_SUGGESTIONS } from '../../shared/assistantEngine.js';
 import type {
   Booking, Catalog, Category, Coupon, Favourite, Notification,
   RecentViewItem, SupportTicket, User,

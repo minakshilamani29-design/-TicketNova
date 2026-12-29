@@ -1,6 +1,6 @@
 import { beforeEach, describe, expect, it, vi } from 'vitest';
-import rawCatalog from '../../../shared/catalog.json';
-import { answerQuery, ASSISTANT_SUGGESTIONS } from '../../../shared/assistantEngine.js';
+import rawCatalog from '../../shared/catalog.json';
+import { answerQuery, ASSISTANT_SUGGESTIONS } from '../../shared/assistantEngine.js';
 import { demoEngine } from './demoEngine';
 import { buildTicketPreviewHtml } from './ticketPreview';
 import { setPreviewUser, setToken } from './api';
